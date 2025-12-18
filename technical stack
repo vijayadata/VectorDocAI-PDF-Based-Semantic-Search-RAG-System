@@ -1,0 +1,44 @@
+Technical Stack
+🔹 Data Ingestion & Processing
+
+Python – Core implementation language
+
+PyPDFLoader (LangChain Community) – PDF text extraction
+
+RecursiveCharacterTextSplitter – Document chunking & context segmentation
+
+🔹 Embeddings & Semantic Search
+
+Hugging Face Sentence Transformers
+
+Model: all-MiniLM-L6-v2
+
+Vector Embeddings – Dense semantic representations
+
+🔹 Vector Store
+
+ChromaDB – Vector database for similarity search and retrieval
+
+Cosine Similarity – Relevance scoring
+
+🔹 LLM & Inference
+
+Local LLM (Qwen) – Lightweight instruction model
+
+llama.cpp / OpenAI-compatible API – Local inference engine
+
+LangChain (ChatOpenAI wrapper) – LLM orchestration
+
+🔹 Retrieval-Augmented Generation (RAG)
+
+Top-K Similarity Retrieval – Context selection
+
+Context Injection Prompting – Grounded response generation
+
+🔹 Environment & Tooling
+
+dotenv – Environment configuration
+
+Virtual Environment (venv) – Dependency isolation
+
+Git / GitHub – Version control
