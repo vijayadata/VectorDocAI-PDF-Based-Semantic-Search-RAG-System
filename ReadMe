@@ -1,0 +1,41 @@
+PDF to RAG Pipeline – Hands-On Implementation
+
+This repository demonstrates a practical, end-to-end implementation of a Retrieval-Augmented Generation (RAG) system built on unstructured PDF documents.
+
+🔧 System Overview
+
+The pipeline converts raw PDF files into AI-queryable knowledge by:
+
+Extracting and normalizing text from PDFs
+
+Segmenting documents into semantically meaningful chunks
+
+Generating dense vector embeddings for semantic search
+
+Indexing embeddings in a vector database for efficient retrieval
+
+Supplying retrieved context to a language model for grounded responses
+
+⚙️ Key Technical Concepts
+
+Recursive chunking for context preservation
+
+Vector similarity search over unstructured text
+
+Context injection to reduce hallucinations
+
+Local LLM integration for privacy and cost control
+
+🎯 Use Cases
+
+Document Q&A systems
+
+Knowledge base search
+
+Internal documentation assistants
+
+Analytics and SQL learning assistants
+
+🧠 Learning Focus
+
+This project emphasizes architecture, data flow, and retrieval quality trade-offs, making it suitable for data engineers, AI engineers, and platform-focused roles.
